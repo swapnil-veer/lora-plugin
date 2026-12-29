@@ -1,0 +1,39 @@
+# MicroPython
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# MicroPython device files
+.micropython/
+boot.py
+main.py
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build and package artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
